@@ -1,0 +1,18 @@
+schema_version = "1.0.0"
+
+id = "io_scene_jmx"
+version = "0.2.4"
+name = "Silkroad Online JMX Formats (vSRO)"
+tagline = "Importa, edita y exporta formatos JMX de Silkroad Online"
+maintainer = "addons-vsro <gregorioseqerala@gmail.com>"
+type = "add-on"
+
+website = "https://github.com/DummkopfOfHachtenduden/SilkroadDoc/wiki/Formats"
+tags = ["Import-Export", "Mesh Modeling", "Animation"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Lee y escribe archivos .bsr/.bms/.bmt/.bsk/.ban/.ddj del cliente del juego"
